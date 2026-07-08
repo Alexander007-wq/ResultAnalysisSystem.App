@@ -1,3 +1,7 @@
 <Solution>
   <Project Path="ResultAnalysisSystem.Api/ResultAnalysisSystem.Api.csproj" />
+  <Project Path="ResultAnalysisSystem.Application/ResultAnalysisSystem.Application.csproj" />
+  <Project Path="ResultAnalysisSystem.Common/ResultAnalysisSystem.Common.csproj" />
+  <Project Path="ResultAnalysisSystem.Data/ResultAnalysisSystem.Data.csproj" />
+  <Project Path="ResultAnalysisSystem.Domain/ResultAnalysisSystem.Domain.csproj" />
 </Solution>

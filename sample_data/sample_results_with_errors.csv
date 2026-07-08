@@ -1,0 +1,6 @@
+MatricNumber,FirstName,LastName,Department,Level,CourseCode,CourseTitle,CreditUnit,AcademicSession,Semester,Score
+PUR006,James,Bello,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,74
+PUR007,Sarah,Ali,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,105
+,Grace,Daniel,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,62
+PUR009,Victor,Obi,Statistics,300,,Statistical Inference,3,2025 or 2026,First Semester,55
+PUR010,Jane,Ibrahim,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,-7

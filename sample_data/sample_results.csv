@@ -1,0 +1,11 @@
+MatricNumber,FirstName,LastName,Department,Level,CourseCode,CourseTitle,CreditUnit,AcademicSession,Semester,Score
+PUR001,Purity,Okoro,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,78
+PUR002,Ada,Nwosu,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,64
+PUR003,Tolu,Adeyemi,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,52
+PUR004,David,Ola,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,43
+PUR005,Mary,Eze,Statistics,300,STA301,Statistical Inference,3,2025 or 2026,First Semester,35
+PUR001,Purity,Okoro,Statistics,300,STA302,Regression Analysis,3,2025 or 2026,First Semester,82
+PUR002,Ada,Nwosu,Statistics,300,STA302,Regression Analysis,3,2025 or 2026,First Semester,59
+PUR003,Tolu,Adeyemi,Statistics,300,STA302,Regression Analysis,3,2025 or 2026,First Semester,47
+PUR004,David,Ola,Statistics,300,STA302,Regression Analysis,3,2025 or 2026,First Semester,39
+PUR005,Mary,Eze,Statistics,300,STA302,Regression Analysis,3,2025 or 2026,First Semester,91
