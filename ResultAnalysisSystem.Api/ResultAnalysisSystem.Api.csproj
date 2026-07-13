@@ -8,11 +8,17 @@
 
 	<ItemGroup>
 		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.9">
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		  <PrivateAssets>all</PrivateAssets>
+		</PackageReference>
 		<PackageReference Include="Microsoft.OpenApi" Version="2.7.6" />
 	</ItemGroup>
 
 	<ItemGroup>
 		<ProjectReference Include="..\ResultAnalysisSystem.Domain\ResultAnalysisSystem.Domain.csproj" />
+		<ProjectReference Include="..\ResultAnalysisSystem.Data\ResultAnalysisSystem.Data.csproj" />
+		<ProjectReference Include="..\ResultAnalysisSystem.Application\ResultAnalysisSystem.Application.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
