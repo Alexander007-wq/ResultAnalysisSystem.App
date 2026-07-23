@@ -74,5 +74,85 @@ public class ApplicationDbContext : DbContext
                 x.Semester
             })
             .IsUnique();
+        modelBuilder.Entity<Student>().HasData(
+    new Student
+    {
+        StudentId = 1,
+        MatricNumber = "PUR001",
+        FirstName = "Purity",
+        LastName = "Okoro",
+        Department = "Statistics",
+        Level = "300",
+        Email = "purity.okoro@example.com",
+        IsActive = true,
+        CreatedAt = new DateTime(2026, 1, 1)
+    },
+    new Student
+    {
+        StudentId = 2,
+        MatricNumber = "PUR002",
+        FirstName = "Ada",
+        LastName = "Nwosu",
+        Department = "Statistics",
+        Level = "300",
+        Email = "ada.nwosu@example.com",
+        IsActive = true,
+        CreatedAt = new DateTime(2026, 1, 1)
+    },
+    new Student
+    {
+        StudentId = 3,
+        MatricNumber = "PUR003",
+        FirstName = "Tolu",
+        LastName = "Adeyemi",
+        Department = "Statistics",
+        Level = "300",
+        Email = "tolu.adeyemi@example.com",
+        IsActive = true,
+        CreatedAt = new DateTime(2026, 1, 1)
+    }
+);
+
+        modelBuilder.Entity<Course>().HasData(
+            new Course
+            {
+                CourseId = 1,
+                CourseCode = "STA301",
+                CourseTitle = "Statistical Inference",
+                CreditUnit = 3,
+                Department = "Statistics",
+                Level = "300",
+                Semester = "First Semester",
+                PassMark = 40,
+                IsActive = true,
+                CreatedAt = new DateTime(2026, 1, 1)
+            },
+            new Course
+            {
+                CourseId = 2,
+                CourseCode = "STA302",
+                CourseTitle = "Regression Analysis",
+                CreditUnit = 3,
+                Department = "Statistics",
+                Level = "300",
+                Semester = "First Semester",
+                PassMark = 40,
+                IsActive = true,
+                CreatedAt = new DateTime(2026, 1, 1)
+            },
+            new Course
+            {
+                CourseId = 3,
+                CourseCode = "STA303",
+                CourseTitle = "Probability Theory",
+                CreditUnit = 2,
+                Department = "Statistics",
+                Level = "300",
+                Semester = "Second Semester",
+                PassMark = 50,
+                IsActive = true,
+                CreatedAt = new DateTime(2026, 1, 1)
+            }
+        );
     }
 }

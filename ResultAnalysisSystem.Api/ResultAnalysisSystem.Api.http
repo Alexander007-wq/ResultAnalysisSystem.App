@@ -1,6 +1,45 @@
-@ResultAnalysisSystem.Api_HostAddress = http://localhost:5013
+@ResultAnalysisSystem.Api_HostAddress = https://localhost:7296
 
-GET {{ResultAnalysisSystem.Api_HostAddress}}/weatherforecast/
+POST {{ResultAnalysisSystem.Api_HostAddress}}/api/auth/login
+Content-Type: application/json
 Accept: application/json
+
+{
+  "username": "admin",
+  "password": "Admin@123"
+}
+###
+
+POST {{ResultAnalysisSystem.Api_HostAddress}}/api/students
+Content-Type: application/json
+
+ {
+  "matricNumber": "PUR004",
+  "firstName": "David",
+  "lastName": "Ola",
+  "department": "Statistics",
+  "level": "300",
+  "email": "david.ola@example.com"
+}
+
+###
+
+GET {{ResultAnalysisSystem.Api_HostAddress}}/api/courses
+Authorization: Bearer 
+
+###
+ 
+POST {{ResultAnalysisSystem.Api_HostAddress}}/api/courses
+Content-Type: application/json
+
+{
+  "courseCode": "STA304",
+  "courseTitle": "Experimental Design",
+  "creditUnit": 3,
+  "department": "Statistics",
+  "level": "300",
+  "semester": "Second Semester",
+  "passMark": 45
+}
 
 ###

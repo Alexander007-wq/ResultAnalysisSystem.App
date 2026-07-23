@@ -8,7 +8,7 @@ public class Student
 {
     public int StudentId { get; set; }
 
-    public int MatricNumber { get; set; }
+    public string MatricNumber { get; set; } = string.Empty;
 
     public string FirstName { get; set; } = string.Empty;
 

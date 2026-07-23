@@ -68,6 +68,47 @@ namespace ResultAnalysisSystem.Data.Migrations
                         .IsUnique();
 
                     b.ToTable("Courses");
+
+                    b.HasData(
+                        new
+                        {
+                            CourseId = 1,
+                            CourseCode = "STA301",
+                            CourseTitle = "Statistical Inference",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CreditUnit = 3,
+                            Department = "Statistics",
+                            IsActive = true,
+                            Level = "300",
+                            PassMark = 40,
+                            Semester = "First Semester"
+                        },
+                        new
+                        {
+                            CourseId = 2,
+                            CourseCode = "STA302",
+                            CourseTitle = "Regression Analysis",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CreditUnit = 3,
+                            Department = "Statistics",
+                            IsActive = true,
+                            Level = "300",
+                            PassMark = 40,
+                            Semester = "First Semester"
+                        },
+                        new
+                        {
+                            CourseId = 3,
+                            CourseCode = "STA303",
+                            CourseTitle = "Probability Theory",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CreditUnit = 2,
+                            Department = "Statistics",
+                            IsActive = true,
+                            Level = "300",
+                            PassMark = 50,
+                            Semester = "Second Semester"
+                        });
                 });
 
             modelBuilder.Entity("ResultAnalysisSystem.Domain.Entities.ResultRecord", b =>
@@ -161,8 +202,9 @@ namespace ResultAnalysisSystem.Data.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("MatricNumber")
-                        .HasColumnType("int");
+                    b.Property<string>("MatricNumber")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
 
                     b.HasKey("StudentId");
 
@@ -170,6 +212,44 @@ namespace ResultAnalysisSystem.Data.Migrations
                         .IsUnique();
 
                     b.ToTable("Students");
+
+                    b.HasData(
+                        new
+                        {
+                            StudentId = 1,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Department = "Statistics",
+                            Email = "purity.okoro@example.com",
+                            FirstName = "Purity",
+                            IsActive = true,
+                            LastName = "Okoro",
+                            Level = "300",
+                            MatricNumber = "PUR001"
+                        },
+                        new
+                        {
+                            StudentId = 2,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Department = "Statistics",
+                            Email = "ada.nwosu@example.com",
+                            FirstName = "Ada",
+                            IsActive = true,
+                            LastName = "Nwosu",
+                            Level = "300",
+                            MatricNumber = "PUR002"
+                        },
+                        new
+                        {
+                            StudentId = 3,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Department = "Statistics",
+                            Email = "tolu.adeyemi@example.com",
+                            FirstName = "Tolu",
+                            IsActive = true,
+                            LastName = "Adeyemi",
+                            Level = "300",
+                            MatricNumber = "PUR003"
+                        });
                 });
 
             modelBuilder.Entity("ResultAnalysisSystem.Domain.Entities.UploadBatch", b =>

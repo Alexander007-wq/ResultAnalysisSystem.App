@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ResultAnalysisSystem.Domain\ResultAnalysisSystem.Domain.csproj" />
+    <ProjectReference Include="..\ResultAnalysisSystem.Common\ResultAnalysisSystem.Common.csproj" />
   </ItemGroup>
 
 </Project>

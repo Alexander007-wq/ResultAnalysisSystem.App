@@ -1,86 +1,81 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace ResultAnalysisSystem.Application.Services;
 
-namespace ResultAnalysisSystem.Application.Services
+public static class GradingService
 {
-    public class GradingService
+    public static string GetGrade(decimal score)
     {
-        public string GetGrade(decimal score)
+        if (score >= 70 && score <= 100)
         {
-            if (score >= 70 && score <= 100)
-            {
-                return "A";
-            }
-
-            if (score >= 60)
-            {
-                return "B";
-            }
-
-            if (score >= 50)
-            {
-                return "C";
-            }
-
-            if (score >= 45)
-            {
-                return "D";
-            }
-
-            if (score >= 40)
-            {
-                return "E";
-            }
-
-            return "F";
+            return "A";
         }
 
-        public decimal GetGradePoint(decimal score)
+        if (score >= 60)
         {
-            if (score >= 70 && score <= 100)
-            {
-                return 5.00m;
-            }
-
-            if (score >= 60)
-            {
-                return 4.00m;
-            }
-
-            if (score >= 50)
-            {
-                return 3.00m;
-            }
-
-            if (score >= 45)
-            {
-                return 2.00m;
-            }
-
-            if (score >= 40)
-            {
-                return 1.00m;
-            }
-
-            return 0.00m;
+            return "B";
         }
 
-        public bool IsPassed(decimal score, int? coursePassMark)
+        if (score >= 50)
         {
-            int effectivePassMark = coursePassMark ?? 40;
-
-            return score >= effectivePassMark;
+            return "C";
         }
 
-        public string GetRemark(decimal score, int? coursePassMark)
+        if (score >= 45)
         {
-            return IsPassed(score, coursePassMark) ? "Passed" : "Failed";
+            return "D";
         }
 
-        public bool IsValidScore(decimal score)
+        if (score >= 40)
         {
-            return score >= 0 && score <= 100;
+            return "E";
         }
+
+        return "F";
+    }
+
+    public static decimal GetGradePoint(decimal score)
+    {
+        if (score >= 70 && score <= 100)
+        {
+            return 5.00m;
+        }
+
+        if (score >= 60)
+        {
+            return 4.00m;
+        }
+
+        if (score >= 50)
+        {
+            return 3.00m;
+        }
+
+        if (score >= 45)
+        {
+            return 2.00m;
+        }
+
+        if (score >= 40)
+        {
+            return 1.00m;
+        }
+
+        return 0.00m;
+    }
+
+    public static bool IsPassed(decimal score, int? coursePassMark)
+    {
+        var effectivePassMark = coursePassMark ?? 40;
+
+        return score >= effectivePassMark;
+    }
+
+    public static string GetRemark(decimal score, int? coursePassMark)
+    {
+        return IsPassed(score, coursePassMark) ? "Passed" : "Failed";
+    }
+
+    public static bool IsValidScore(decimal score)
+    {
+        return score >= 0 && score <= 100;
     }
 }
